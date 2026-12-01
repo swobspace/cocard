@@ -1,5 +1,6 @@
 require_dependency 'wobauth/concerns/models/user_concerns'
 class Wobauth::User < ActiveRecord::Base
+  has_many :notes, inverse_of: :user, dependent: :destroy
   # dependencies within wobauth models
   include UserConcerns
 
