@@ -104,7 +104,7 @@ export default class extends Controller {
 
   simpleOptions(options) {
     options.layout = {
-      topEnd: 'null'
+      topEnd: null
     }
     options.pagingType = "numbers"
   }
