@@ -1,5 +1,10 @@
 = Changelog
 
+== 1.0.8 - 2026-12-26
+
+* Security fixes
+* kleinere Bugfixes
+
 == 1.0.7 - 2026-11-21
 
 * Security Updates (u.a. wegen rubyßhell https://heise.de/-11532469)

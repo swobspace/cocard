@@ -29,7 +29,7 @@ gem "cssbundling-rails"
 
 # Use Redis adapter to run Action Cable in production
 # <6 wegen action cable 2026-08-03 https://github.com/rails/rails/pull/58344
-gem "redis", ">= 4.0.1", "< 6"
+gem "redis"
 
 # Use Kredis to get higher-level data types in Redis [https://github.com/rails/kredis]
 # gem "kredis"
@@ -83,8 +83,7 @@ group :test do
   gem "shoulda-matchers", require: false
   gem 'factory_bot_rails'
   gem "capybara"
-  gem 'selenium-webdriver'
-  gem 'webdriver'
+  gem 'capybara-playwright-driver'
   gem 'launchy'
   gem 'webmock'
 end
